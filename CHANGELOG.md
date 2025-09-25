@@ -1,3 +1,7 @@
+# v0.2.1
+
+- Widen `vmm-sys-util` to v0.12.0-v0.14.0.
+
 # v0.2.0
 
 - Implement `Versionize` for arrays of arbitrary length, instead of just up to 32.
